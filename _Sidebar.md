@@ -1,5 +1,3 @@
-## Table of Contents
-
 - [[Home]]
 
 ## Introduction to Biomedical Data Science in AWS
