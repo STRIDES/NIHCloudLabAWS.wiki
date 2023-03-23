@@ -1,16 +1,14 @@
 ## Table of Contents
 
 - [[Home]]
-- [[Getting Started]]
 
-## Architecture
+## Introduction to Biomedical Data Science in AWS
 
-- [[Authentication Flow]]
-- [[Administration]]
-...
+- [[Week 1]]
+- [[Week2]]
 
-## Infrastructure
+## Introduction to Computational Genomics in AWS
 
-- [[Cron Jobs]]
-- [[Deployment Procedure]]
-- [[Environment Variables]]
+- [[Week 1]]
+- [[Week 2]]
+- [[Week 3]]
